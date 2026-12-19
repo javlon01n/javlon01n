@@ -33,7 +33,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[NexHire](https://nexhire.cloud)** <br/><sub>🌐 [Live demo](https://nexhire.cloud)</sub> | Job platform for foreigners in Korea, 4 UI languages | NestJS monorepo · GraphQL/REST · MongoDB · React |
+| **[NexHire](https://github.com/javlon01n/NexHire)** <br/><sub>🌐 [Live demo](https://nexhire.cloud)</sub> | Job platform for foreigners in Korea, 4 UI languages: [backend](https://github.com/javlon01n/NexHire) + [frontend](https://github.com/javlon01n/NexHire-next) | NestJS monorepo · GraphQL/REST · MongoDB · React |
 | **[Hisobot](https://github.com/javlon01n/Hisobot)** | Telegram bot that collects store data and turns it into clean daily reports, so owners track sales without spreadsheets | Telegram Bot API · Automated reporting |
 | **[NOVA](https://github.com/javlon01n/nova)** <br/><sub>🚧 deploy coming soon</sub> | Clothing e-commerce store (men / women / kids): [backend](https://github.com/javlon01n/nova) + [frontend](https://github.com/javlon01n/nova-frontend) | TypeScript · Express · MongoDB · React |
 | **[Burak](https://github.com/javlon01n/burak)** | Full-stack restaurant app: [backend](https://github.com/javlon01n/burak) + [frontend](https://github.com/javlon01n/burak-react) | Node · Express · TS · React · Redux |
@@ -48,4 +48,3 @@
 </p>
 
 <p align="center"><i>Open to full-stack / AI engineering roles and freelance projects.</i></p>
-
