@@ -33,9 +33,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[NexHire](https://github.com/javlon01n/REPO)** | Job platform for foreigners in Korea, 4 UI languages | NestJS monorepo · GraphQL/REST · MongoDB · React |
+| **NexHire** <br/><sub>🚧 in progress</sub> | Job platform for foreigners in Korea, 4 UI languages | NestJS monorepo · GraphQL/REST · MongoDB · React |
 | **[Hisobot](https://github.com/javlon01n/Hisobot)** | Telegram bot that collects store data and turns it into clean daily reports, so owners track sales without spreadsheets | Telegram Bot API · Automated reporting |
-| **[NOVA](https://github.com/javlon01n/REPO)** | Clothing e-commerce store (men / women / kids) | TypeScript · Express · MongoDB · React |
+| **NOVA** <br/><sub>🚧 in progress</sub> | Clothing e-commerce store (men / women / kids) | TypeScript · Express · MongoDB · React |
 | **[Burak](https://github.com/javlon01n/burak)** | Full-stack restaurant app: [backend](https://github.com/javlon01n/burak) + [frontend](https://github.com/javlon01n/burak-react) | Node · Express · TS · React · Redux |
 
 ---
