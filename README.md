@@ -44,7 +44,7 @@
 
 <p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=javlon01n&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javlon01n&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javlon01n&layout=compact&hide=jupyter%20notebook&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center"><i>Open to full-stack / AI engineering roles and freelance projects.</i></p>
